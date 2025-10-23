@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ایجاد مینوی شفاف</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+   <nav>
+     <ul>
+        <li><a href="#">خانه</a></li>
+        <li><a href="#">بلاگ</a></li>
+        <li><a href="#">درباره ما</a></li>
+        <li><a href="#">خدمات</a></li>
+        <li><a href="#">ارتباط با ما</a></li>
+    </ul>
+   </nav>
+    <h1>www.edima.ir</h1>
+    <p>لطفا با لایک وکامنت مارا حمایت کنید</p>
+  </header>
+
+  <div>
+    <p>بخش کار گراف ها از اینجا شروع میشود </p>
+    <p>اول بار چارت</p>
+
+      
+  <canvas id="myChart"></canvas>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<script>
+  const myVar = document.getElementById('myChart');
+
+  new Chart(myVar, {
+    type: 'bar',
+    data: {
+      labels: ['Jun', 'Feb', 'March', 'April', 'May', 'June', 'July', 'Aguast', 'September', 'Octber', 'November', 'December'],
+      datasets: [{
+        label: '$ Salary of employee during the year',
+        data: [12000, 18000, 24000, 30000, 7000, 42000, 48000, 17000, 60000, 66000, 72000, 10000],
+           backgroundColor:[
+            'rgba(255, 99, 132, 0.2)',
+            'rgba(255, 159, 64, 0.2)',
+            'rgba(255, 205, 86,0.2)',
+            'rgba(255, 99, 132, 0.2 )',
+            'rgba(75, 192, 192, 0.2)',
+            'rgba(54, 165, 235, 0.2)',
+            'rgba(102, 153, 255, 0.2)',
+            'rgba(255, 99, 132, 0.2)',
+            'rgba(102, 153, 255, 0.2)',
+            'rgba(255, 99, 132, 0.2)',
+            'rgba(255, 205, 86,0.2)',
+            'rgba(255, 99, 132, 0.2)',
+          ]
+          
+      }]
+    },
+    options: {
+      scales: {
+        y: {
+          beginAtZero: true
+        }
+      }
+    }
+  });
+</script>
+
+  </div>
+
+  <!--پای چارت div  -->
+
+  <div class="pieChart">
+    <p>پای چارت</p>
+
+      <canvas id="pieChart"></canvas>
+      <script>
+  const mypie = document.getElementById('pieChart');
+
+  new Chart(mypie, {
+    type: 'pie',
+    data: {
+        labels: ['Sutarday', 'Sunday', 'Monday', 'Theusday', 'Wednesday', 'Thursday'],
+        datasets: [{
+          label: '% The progress of work',
+          data: [10, 30, 45, 70, 90, 100]
+       
+        }]
+    }
+  });
+  
+</script>
+
+  </div>
+
+
+    <!--لاین چارت div  -->
+
+  <div class="pieChart">
+    <p>لاین چارت </p>
+
+      <canvas id="lineChart"></canvas>
+      <script>
+  const lChart = document.getElementById('lineChart');
+
+  new Chart(lChart, {
+    type: 'line',
+    data: {
+        labels: [1,2, 3, 4, 5, 6, 7, 8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30],
+        datasets: [{
+          label: '% The progress of work',
+          data: [0,3,7,10,20,25, 30,35,40,45,50,55,60,65, 70,75,80, 85,90,95, 100]
+       
+        }]
+    },
+    options: {
+      scales: {
+        y: {
+          beginAtZero: true
+        }
+      }
+    }
+  });
+  
+</script>
+
+  </div>
+    
+</body>
+</html>
